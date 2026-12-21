@@ -31,7 +31,7 @@
     "oxlint": "1.97.0",
     "oxlint-tsgolint": "7.0.2009",
     "playwright-core": "1.66.0",
-    "turbo": "2.11.14",
+    "turbo": "2.11.17",
     "typescript": "6.0.3"
   },
   "engines": {
